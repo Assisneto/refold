@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Café com Inglês — Comprehensible Input → Refold (Improved)</title>
+  <meta name="description" content="A one-page, talk-ready landing about Comprehensible Input and the Refold Method (with Stage 0 and core activities)." />
+  <style>
+    :root{
+      --bg: #0b1020; --bg-soft: #101735; --card: #121a3c;
+      --text: #eaf0ff; --muted: #b7c1ff;
+      --brand: #7c9cff; --brand-2: #57e6e6;
+      --ok: #98ec8c; --shadow: 0 10px 30px rgba(6,12,40,.35);
+      --radius: 18px; --maxw: 1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:
+      radial-gradient(80% 60% at 80% 10%,rgba(124,156,255,.15),transparent),
+      linear-gradient(180deg,var(--bg) 0%, #0b1228 60%, #0a0f22 100%);
+      color:var(--text);font:400 16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial}
+    a{color:var(--brand-2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+    .hero{padding:80px 0 60px}
+    .hero h1{font-size:clamp(28px,5vw,48px);line-height:1.1;margin:0 0 14px}
+    .hero p{max-width:760px;color:var(--muted);margin:10px 0 24px}
+    .badge{display:inline-flex;gap:10px;align-items:center;background:rgba(124,156,255,.12);color:var(--brand);
+      border:1px solid rgba(124,156,255,.25);padding:6px 12px;border-radius:999px;font-size:14px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{padding:12px 18px;border-radius:12px;background:linear-gradient(180deg,var(--brand),#567aff);
+      color:#04102b;font-weight:700;border:0;box-shadow:var(--shadow);cursor:pointer}
+    section{padding:64px 0;border-top:1px solid rgba(124,156,255,.12)}
+    h2{font-size:clamp(22px,3.5vw,34px);margin:0 0 18px}
+    .lead{color:var(--muted);max-width:840px}
+    .grid{display:grid;gap:18px}
+    @media(min-width:768px){.grid.cols-2{grid-template-columns:1fr 1fr}}
+    @media(min-width:900px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    .card{background:linear-gradient(180deg,rgba(124,156,255,.06),rgba(87,230,230,.05));
+      border:1px solid rgba(124,156,255,.18);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 10px;font-size:20px}
+    .kpi{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}
+    .stage .num{width:36px;height:36px;border-radius:12px;background:linear-gradient(180deg,var(--brand-2),#39c6c6);
+      display:inline-grid;place-items:center;color:#042629;font-weight:900;margin-bottom:12px;box-shadow:0 8px 30px rgba(87,230,230,.35)}
+    .stage ul{padding-left:18px;margin:10px 0}
+    .stage li{margin:6px 0}
+    .highlight{background:linear-gradient(180deg,rgba(87,230,230,.12),rgba(124,156,255,.12));
+      border:1px dashed rgba(124,156,255,.35);border-radius:16px;padding:14px}
+    .list-check{list-style:none;padding:0;margin:10px 0}
+    .list-check li{margin:8px 0;padding-left:28px;position:relative}
+    .list-check li:before{content:"✔";position:absolute;left:0;top:0;color:var(--ok)}
+    .script{background:rgba(8,14,34,.5);border:1px solid rgba(124,156,255,.2);border-radius:16px;padding:14px}
+    .footer{padding:40px 0;color:var(--muted);font-size:14px}
+    .pill{display:inline-block;border:1px solid rgba(124,156,255,.18);padding:6px 10px;border-radius:999px;margin:6px 8px 0 0;color:var(--muted)}
+    .note{font-size:14px;color:var(--muted)}
+    /* figures */
+    .figure{background:linear-gradient(180deg,rgba(124,156,255,.06),rgba(87,230,230,.05));
+      border:1px solid rgba(124,156,255,.18);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+    .figure figcaption{color:var(--muted);font-size:14px;margin-top:8px}
+    .svgcard{background:transparent}
+    img.responsive{max-width:100%;height:auto;border-radius:12px;display:block}
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <span class="badge">☕ Café com Inglês • Comprehensible Input → Refold</span>
+      <h1>Comprehensible Input — The Engine Behind Refold</h1>
+      <p class="lead">We acquire language by understanding messages. This idea, popularized by linguist <em>Stephen Krashen</em>, is called <strong>comprehensible input</strong>. Keep content easy-plus (often called <strong>i+1</strong>), enjoyable, and massive — your brain will naturally acquire grammar and vocabulary over time.</p>
+      <div class="cta"><a class="btn" href="#input">Start here</a></div>
+      <p class="note">Use this page as a live “slide” for our Café com Inglês light talks.</p>
+    </div>
+  </header>
+
+  <!-- 1) COMPREHENSIBLE INPUT FIRST -->
+  <section id="input">
+    <div class="container">
+      <h2>What is “Comprehensible Input”?</h2>
+      <p class="lead">Krashen’s Input Hypothesis says we progress when we understand input that’s just beyond our current level (<strong>i+1</strong>). Lower stress and high interest help acquisition; output (speaking/writing) improves as a result of strong comprehension.</p>
+
+      <!-- Two helpful visuals -->
+      <div class="grid cols-2" style="margin-top:18px">
+        <figure class="figure svgcard">
+          <!-- i → i+1 diagram -->
+          <svg viewBox="0 0 680 200" role="img" aria-label="i to i+1 diagram" width="100%" height="200">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0%" stop-color="#7c9cff" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#57e6e6" stop-opacity="0.25"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="30" width="640" height="120" rx="14" fill="url(#g1)" stroke="rgba(124,156,255,.5)"/>
+            <rect x="40" y="60" width="360" height="60" rx="10" fill="rgba(124,156,255,.25)" stroke="rgba(124,156,255,.6)"/>
+            <text x="60" y="98" fill="#eaf0ff" font-weight="700">i — your current level</text>
+            <rect x="410" y="60" width="210" height="60" rx="10" fill="rgba(87,230,230,.25)" stroke="rgba(87,230,230,.6)"/>
+            <text x="430" y="98" fill="#eaf0ff" font-weight="700">+1 — small challenge</text>
+            <path d="M 100 150 C 220 170, 420 170, 560 150" fill="none" stroke="#98ec8c" stroke-width="4"/>
+            <polygon points="560,150 548,144 548,156" fill="#98ec8c"/>
+            <text x="240" y="188" fill="#98ec8c" font-weight="700">progress with enjoyable, understandable input</text>
+          </svg>
+          <figcaption><strong>i → i+1:</strong> stay in the “easy-plus” zone. Too hard = frustration; too easy = no growth.</figcaption>
+        </figure>
+
+        <figure class="figure svgcard">
+          <!-- Intake → Output -->
+          <svg viewBox="0 0 680 200" role="img" aria-label="Refold intake to output" width="100%" height="200">
+            <defs>
+              <linearGradient id="g2" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0%" stop-color="#57e6e6" stop-opacity="0.4"/>
+                <stop offset="100%" stop-color="#7c9cff" stop-opacity="0.3"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="30" width="640" height="120" rx="14" fill="url(#g2)" stroke="rgba(124,156,255,.5)"/>
+            <text x="60" y="90" fill="#eaf0ff" font-size="18" font-weight="700">Massive Comprehensible Input</text>
+            <text x="60" y="118" fill="#b7c1ff" font-size="14">listening + reading you mostly understand</text>
+            <path d="M 400 60 C 460 40, 520 40, 600 60" fill="none" stroke="#98ec8c" stroke-width="5"/>
+            <polygon points="600,60 588,54 588,66" fill="#98ec8c"/>
+            <text x="410" y="36" fill="#98ec8c" font-size="14" font-weight="700">later → confident output</text>
+          </svg>
+          <figcaption><strong>Intake first:</strong> output emerges naturally when comprehension is strong.</figcaption>
+        </figure>
+      </div>
+
+      <div class="grid cols-3" style="margin-top:18px">
+        <div class="card">
+          <h3>Key Ideas</h3>
+          <ul class="list-check">
+            <li>Learn from input you can mostly understand (<strong>i+1</strong>).</li>
+            <li>Keep anxiety low; keep interest high.</li>
+            <li>Grammar helps as a tool, but understanding drives growth.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>How It Feels</h3>
+          <ul class="list-check">
+            <li>Easy-ish, not exhausting; you follow the story.</li>
+            <li>You don’t need every word to “get it”.</li>
+            <li>Patterns start clicking after weeks of exposure.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Practical Tips</h3>
+          <ul class="list-check">
+            <li>Pick content you enjoy (series, YouTube, podcasts, blogs).</li>
+            <li>Use subtitles/transcripts to boost comprehension.</li>
+            <li>Prefer frequent short sessions over rare long ones.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="highlight" style="margin-top:16px">
+        <strong>Takeaway:</strong> If you can’t easily understand it, lower difficulty (easier show, slower video, transcript) so your brain can absorb patterns at scale.
+      </div>
+    </div>
+  </section>
+
+  <!-- 1.5) REfold Core Activities  -->
+  <section id="activities">
+    <div class="container">
+      <h2>Refold’s Core Activities</h2>
+      <p class="lead">Refold organizes your work into three complementary activities that you’ll keep using across all stages.</p>
+      <div class="grid cols-3" style="margin-top:18px">
+        <div class="card">
+          <h3>Active Immersion</h3>
+          <p>Focused listening/reading in your target language (TL). Use subtitles/transcripts as needed to keep it comprehensible.</p>
+          <div class="highlight"><strong>Purpose:</strong> Build real understanding from content you care about.</div>
+        </div>
+        <div class="card">
+          <h3>Passive Listening</h3>
+          <p>Audio in the background when you can’t focus 100%. Not a replacement for active immersion—but a helpful boost.</p>
+          <div class="highlight"><strong>Tip:</strong> Reuse audio from content you’ve already understood.</div>
+        </div>
+        <div class="card">
+          <h3>Active Study (SRS)</h3>
+          <p>Light study to support immersion: learn useful words/phrases with spaced repetition (flashcards), and check grammar patterns as needed.</p>
+          <div class="highlight"><strong>Rule of thumb:</strong> Study supports immersion; it doesn’t replace it.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) THEN REFOLD METHOD -->
+  <section id="stages">
+    <div class="container">
+      <h2>The Refold Method — Stages 0 → 4</h2>
+      <p class="lead">Refold is a long-term immersion framework: build understanding first, then speak and write with confidence.</p>
+
+      <div class="grid cols-2" style="margin-top:22px">
+        <article class="card stage">
+          <div class="num">0</div>
+          <h3>Stage 0 — Get Set Up</h3>
+          <div class="kpi">overview • tools • expectations</div>
+          <ul>
+            <li>Understand the roadmap and the three core activities.</li>
+            <li>Choose your content pipeline (shows, YouTube, podcasts, readers).</li>
+            <li>Decide how you’ll support immersion (subs, transcripts, SRS).</li>
+          </ul>
+          <div class="highlight"><strong>Goal:</strong> Be ready to start Stage 1 with a simple plan you can stick to.</div>
+        </article>
+
+        <article class="card stage">
+          <div class="num">1</div>
+          <h3>Stage 1 — Learn the Basics</h3>
+          <div class="kpi">foundation • sounds • high‑frequency words</div>
+          <ul>
+            <li>Get comfortable with sounds, stress, and rhythm.</li>
+            <li>Build a base of common words and patterns (with audio+text).</li>
+            <li>Light grammar awareness to make sense of what you see/hear.</li>
+          </ul>
+          <div class="highlight"><strong>Goal:</strong> Turn the language from “noise” into familiar patterns so you can learn directly from TL content.</div>
+        </article>
+
+        <article class="card stage">
+          <div class="num">2</div>
+          <h3>Stage 2 — Learn to Understand</h3>
+          <div class="kpi">massive immersion • audio+text • genre focus</div>
+          <ul>
+            <li>Consume a lot of content you mostly understand; keep it enjoyable.</li>
+            <li>Pair audio with text (podcasts+transcripts, series+subs, readers).</li>
+            <li>Aim to reach strong comprehension in a favorite genre; then expand.</li>
+          </ul>
+          <div class="highlight"><strong>Goal:</strong> Everyday native content becomes comfortable; immersion starts to feel self‑sustaining.</div>
+        </article>
+
+        <article class="card stage">
+          <div class="num">3</div>
+          <h3>Stage 3 — Learn to Speak</h3>
+          <div class="kpi">output grows from comprehension</div>
+          <ul>
+            <li>Start/scale speaking when you feel ready; keep stakes low.</li>
+            <li>Use guided prompts, exchanges, and short writing for feedback.</li>
+            <li>Keep immersing; use study to fix recurring gaps.</li>
+          </ul>
+          <div class="highlight"><strong>Goal:</strong> Comfortable, clear communication; fluency before heavy accuracy.</div>
+        </article>
+
+        <article class="card stage">
+          <div class="num">4</div>
+          <h3>Stage 4 — Expand Your Ability</h3>
+          <div class="kpi">ongoing • specialize & refine</div>
+          <ul>
+            <li>Broaden registers (casual, professional, academic) and accents.</li>
+            <li>Target weak spots (numbers, phrasal verbs, discourse markers).</li>
+            <li>Refine pronunciation & style with focused practice.</li>
+          </ul>
+          <div class="highlight"><strong>Goal:</strong> Versatile, confident use across situations and domains.</div>
+        </article>
+      </div>
+
+      <div class="highlight" style="margin-top:16px">
+        <strong>Milestone to watch:</strong> If one genre feels ~effortless, you’ve likely hit a strong comprehension level—double down there before branching out.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) PRACTICE PLAN -->
+  <section id="practice">
+    <div class="container">
+      <h2>Team Practice Plan — “Café com Inglês”</h2>
+      <p class="lead">Use this to practice together at work while staying aligned with CI + Refold.</p>
+
+      <div class="grid cols-2" style="margin-top:18px">
+        <div class="card">
+          <h3>Weekly Routine</h3>
+          <ul class="list-check">
+            <li><strong>Active Immersion:</strong> Short, focused sessions with audio+text.</li>
+            <li><strong>Passive Listening:</strong> Re‑listen to familiar audio while commuting or doing chores.</li>
+            <li><strong>Active Study:</strong> A few useful cards/phrases from what you immersed in.</li>
+            <li><strong>Friday Light Talk:</strong> one clip you liked + one phrase you noticed.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Content Ladder</h3>
+          <ul class="list-check">
+            <li>Start: graded channels, slow news, learners’ podcasts.</li>
+            <li>Next: sitcoms, vlogs, tech talks with subs.</li>
+            <li>Later: native podcasts, movies, audiobooks (subs off).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) TALK SCRIPT -->
+  <section id="script">
+    <div class="container">
+      <h2>Quick Talk Script (5–7 minutes)</h2>
+      <div class="script">
+        <p><strong>Core Message:</strong> “We learn by understanding. Build comprehension first; speaking emerges.”</p>
+        <p><strong>Flow:</strong> CI → i+1 → core activities → Refold stages → weekly plan → challenge.</p>
+        <p><strong>Close:</strong> “Pick one show and stick with it for 4 weeks. If it’s hard, make it easier.”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) SOURCES & LINKS -->
+  <section id="resources">
+    <div class="container">
+      <h2>Resources & Credits</h2>
+      <p class="lead">Deep‑dive content from Refold and Stephen Krashen.</p>
+      <div>
+        <a class="pill" href="https://refold.la/simplified/" target="_blank" rel="noopener">Refold — Simple Roadmap (index)</a>
+        <a class="pill" href="https://refold.la/simplified/stage-0/a/whats-my-level/" target="_blank" rel="noopener">Stage 0 — What’s My Level?</a>
+        <a class="pill" href="https://refold.la/simplified/stage-0/a/activities-explained/" target="_blank" rel="noopener">Stage 0 — Activities Explained</a>
+        <a class="pill" href="https://refold.la/simplified/stage-1/a/language-basics/" target="_blank" rel="noopener">Stage 1 — Language Basics</a>
+        <a class="pill" href="https://refold.la/simplified/stage-2/b/reading" target="_blank" rel="noopener">Stage 2 — Reading</a>
+        <a class="pill" href="https://refold.la/simplified/stage-2/b/immersion-guide/" target="_blank" rel="noopener">Stage 2 — Immersion Guide</a>
+        <a class="pill" href="https://refold.la/simplified/stage-3/b/activity-guide/" target="_blank" rel="noopener">Stage 3 — Activity Guide</a>
+        <a class="pill" href="https://en.wikipedia.org/wiki/Input_hypothesis" target="_blank" rel="noopener">Input Hypothesis (overview)</a>
+        <a class="pill" href="https://www.sdkrashen.com/content/books/principles_and_practice.pdf" target="_blank" rel="noopener">Krashen — Principles & Practice (PDF)</a>
+        <a class="pill" href="https://sdkrashen.com/content/articles/nontargeted_input.pdf" target="_blank" rel="noopener">Krashen — Non‑Targeted CI (PDF)</a>
+      </div>
+      <p class="note" style="margin-top:12px">Diagrams above are inline SVG created for this talk.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">Made with ☕ for our team — “Café com Inglês”.</div>
+  </footer>
+</body>
+</html>
